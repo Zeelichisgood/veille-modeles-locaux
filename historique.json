@@ -1,8 +1,28 @@
 {
   "version": 1,
   "description": "Historique des modèles déjà vus par la veille. Sert à ne signaler que les nouveautés. Ne contient aucune donnée personnelle.",
-  "derniere_mise_a_jour": "2026-11-24",
+  "derniere_mise_a_jour": "2026-12-01",
   "modeles": {
+    "huggingface:1bit-MONSTER/Inkling-2-Mini-NVFP4-MXFP8-loom:": {
+      "statut": "ecarte",
+      "raison": "taille du fichier quantifié non déterminée ; nombre de paramètres non déterminé",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "1bit-MONSTER/Inkling-2-Mini-NVFP4-MXFP8-loom",
+      "tag": null,
+      "taille_go": null,
+      "parametres_milliards": null,
+      "licence": "apache-2.0",
+      "langues": [],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": null,
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/1bit-MONSTER/Inkling-2-Mini-NVFP4-MXFP8-loom",
+      "description": ""
+    },
     "huggingface:1bit-MONSTER/Qwen3-4B-GGUF-loom:": {
       "statut": "ecarte",
       "raison": "taille du fichier quantifié non déterminée",
@@ -21,6 +41,28 @@
       "quantification": null,
       "commande_pull": null,
       "source_url": "https://huggingface.co/1bit-MONSTER/Qwen3-4B-GGUF-loom",
+      "description": ""
+    },
+    "huggingface:1bit-MONSTER/Qwen3.8-27B-Q4_K_M-MTP-Q6K-GGUF:": {
+      "statut": "ecarte",
+      "raison": "trop gros : 16.9 Go >= 9.0 Go (budget mémoire) ; hors tranche : 27.0 Md (attendu 3.0–14.0 Md) ; pas de français annoncé (langues: en)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "1bit-MONSTER/Qwen3.8-27B-Q4_K_M-MTP-Q6K-GGUF",
+      "tag": null,
+      "taille_go": 16.9,
+      "parametres_milliards": 27.0,
+      "licence": "apache-2.0",
+      "langues": [
+        "en"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q4_K_M",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/1bit-MONSTER/Qwen3.8-27B-Q4_K_M-MTP-Q6K-GGUF",
       "description": ""
     },
     "huggingface:3SENN/atelier-decisions:": {
@@ -69,6 +111,50 @@
       "source_url": "https://huggingface.co/AI-GENERATED-NO/gemma-4-12B-it-qat-GGUF-mirror",
       "description": ""
     },
+    "huggingface:Aisaieve/Ternary-Bonsai-2.5-22B-GGUF:": {
+      "statut": "ecarte",
+      "raison": "hors tranche : 22.0 Md (attendu 3.0–14.0 Md) ; pas de français annoncé (langues: en)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "Aisaieve/Ternary-Bonsai-2.5-22B-GGUF",
+      "tag": null,
+      "taille_go": 4.97,
+      "parametres_milliards": 22.0,
+      "licence": "apache-2.0",
+      "langues": [
+        "en"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q1_0",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/Aisaieve/Ternary-Bonsai-2.5-22B-GGUF",
+      "description": ""
+    },
+    "huggingface:Aisaieve/Ternary-Bonsai-2.5-24B-GGUF:": {
+      "statut": "ecarte",
+      "raison": "hors tranche : 24.0 Md (attendu 3.0–14.0 Md) ; pas de français annoncé (langues: en)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "Aisaieve/Ternary-Bonsai-2.5-24B-GGUF",
+      "tag": null,
+      "taille_go": 5.32,
+      "parametres_milliards": 24.0,
+      "licence": "apache-2.0",
+      "langues": [
+        "en"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q1_0",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/Aisaieve/Ternary-Bonsai-2.5-24B-GGUF",
+      "description": ""
+    },
     "huggingface:Aleph-Alpha/Kolibri-1.1-GGUF:": {
       "statut": "ecarte",
       "raison": "trop gros : 45.51 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé ; pas de français annoncé (langues: de, en)",
@@ -90,6 +176,26 @@
       "quantification": "Q4_K_M",
       "commande_pull": null,
       "source_url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1-GGUF",
+      "description": ""
+    },
+    "huggingface:AlephFunk/bonsai25-27b-1bit-balance-of-values:": {
+      "statut": "ecarte",
+      "raison": "hors tranche : 27.0 Md (attendu 3.0–14.0 Md)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "AlephFunk/bonsai25-27b-1bit-balance-of-values",
+      "tag": null,
+      "taille_go": 0.22,
+      "parametres_milliards": 27.0,
+      "licence": "mit",
+      "langues": [],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": null,
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/AlephFunk/bonsai25-27b-1bit-balance-of-values",
       "description": ""
     },
     "huggingface:AngelSlim/Hy4-flash-GGUF:": {
@@ -209,6 +315,46 @@
       "source_url": "https://huggingface.co/BeriaLabs/Inkling-2-Mini-gollum-RC1-GGUF",
       "description": ""
     },
+    "huggingface:DeepBeepMeep/3D:": {
+      "statut": "ecarte",
+      "raison": "nombre de paramètres non déterminé ; licence inconnue (règle par défaut : refuser)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "DeepBeepMeep/3D",
+      "tag": null,
+      "taille_go": 2.71,
+      "parametres_milliards": null,
+      "licence": null,
+      "langues": [],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q4_K_M",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/DeepBeepMeep/3D",
+      "description": ""
+    },
+    "huggingface:DeepBeepMeep/MiniMax-H3:": {
+      "statut": "ecarte",
+      "raison": "trop gros : 14.58 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé ; licence inconnue (règle par défaut : refuser)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "DeepBeepMeep/MiniMax-H3",
+      "tag": null,
+      "taille_go": 14.58,
+      "parametres_milliards": null,
+      "licence": null,
+      "langues": [],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q4_K_M",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/DeepBeepMeep/MiniMax-H3",
+      "description": ""
+    },
     "huggingface:DeepNarra/Paham-Experimental:": {
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
@@ -290,6 +436,26 @@
       "quantification": "Q4_K_M",
       "commande_pull": null,
       "source_url": "https://huggingface.co/Harfusha/local-ai-hub-preprocess-qwen25-coder-3b",
+      "description": ""
+    },
+    "huggingface:HyperFX/Qwen3.8-27B-Heretic-GGUF:": {
+      "statut": "ecarte",
+      "raison": "trop gros : 16.74 Go >= 9.0 Go (budget mémoire) ; hors tranche : 27.0 Md (attendu 3.0–14.0 Md) ; licence inconnue (règle par défaut : refuser)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "HyperFX/Qwen3.8-27B-Heretic-GGUF",
+      "tag": null,
+      "taille_go": 16.74,
+      "parametres_milliards": 27.0,
+      "licence": null,
+      "langues": [],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q4_K_M",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/HyperFX/Qwen3.8-27B-Heretic-GGUF",
       "description": ""
     },
     "huggingface:IDONTCARELETMEIN/deaftones-8B-GGUF:": {
@@ -676,6 +842,33 @@
       "source_url": "https://huggingface.co/Piyush00023/coffy-3.2-flash-GGUF",
       "description": ""
     },
+    "huggingface:RTorney/Inkling-2-Mini-Tarkh-Mobile:": {
+      "statut": "ecarte",
+      "raison": "nombre de paramètres non déterminé",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "RTorney/Inkling-2-Mini-Tarkh-Mobile",
+      "tag": null,
+      "taille_go": 7.79,
+      "parametres_milliards": null,
+      "licence": "apache-2.0",
+      "langues": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "zh",
+        "multilingual"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": null,
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/RTorney/Inkling-2-Mini-Tarkh-Mobile",
+      "description": ""
+    },
     "huggingface:Recogment/qwen3.5-9b-gguf:": {
       "statut": "vu",
       "premiere_observation": "2026-11-23",
@@ -693,6 +886,28 @@
       "quantification": "Q4_K_M",
       "commande_pull": null,
       "source_url": "https://huggingface.co/Recogment/qwen3.5-9b-gguf",
+      "description": ""
+    },
+    "huggingface:Rik0411/medproqa-phi35-lora:": {
+      "statut": "ecarte",
+      "raison": "nombre de paramètres non déterminé ; pas de français annoncé (langues: en)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "Rik0411/medproqa-phi35-lora",
+      "tag": null,
+      "taille_go": 0.02,
+      "parametres_milliards": null,
+      "licence": "mit",
+      "langues": [
+        "en"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": null,
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/Rik0411/medproqa-phi35-lora",
       "description": ""
     },
     "huggingface:SevenDays3D/Qwen3-Coder-30B-A3B-Instruct:": {
@@ -736,6 +951,48 @@
       "quantification": "Q4_K_M",
       "commande_pull": null,
       "source_url": "https://huggingface.co/TRACCERR/Qwen3-VL-8B-Instruct-Cuneiform-v3_Nov2026",
+      "description": ""
+    },
+    "huggingface:Vejvro/Unizak2.5-1.5B-Instruct-GGUF:": {
+      "statut": "ecarte",
+      "raison": "hors tranche : 1.5 Md (attendu 3.0–14.0 Md) ; pas de français annoncé (langues: sk)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "Vejvro/Unizak2.5-1.5B-Instruct-GGUF",
+      "tag": null,
+      "taille_go": 1.65,
+      "parametres_milliards": 1.5,
+      "licence": "apache-2.0",
+      "langues": [
+        "sk"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q8",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/Vejvro/Unizak2.5-1.5B-Instruct-GGUF",
+      "description": ""
+    },
+    "huggingface:VladJevr/Wan:": {
+      "statut": "ecarte",
+      "raison": "trop gros : 15.41 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé ; licence inconnue (règle par défaut : refuser)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "VladJevr/Wan",
+      "tag": null,
+      "taille_go": 15.41,
+      "parametres_milliards": null,
+      "licence": null,
+      "langues": [],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q8_0",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/VladJevr/Wan",
       "description": ""
     },
     "huggingface:VoDa-Techno/VoDa-AI4-Coder-27b:": {
@@ -1179,6 +1436,50 @@
       "source_url": "https://huggingface.co/bartowski/Inkling-2-Mini-GGUF",
       "description": ""
     },
+    "huggingface:bartowski/distil-labs_Qwen3.8-27B-flexible-chat-template-GGUF:": {
+      "statut": "ecarte",
+      "raison": "trop gros : 17.38 Go >= 9.0 Go (budget mémoire) ; hors tranche : 27.0 Md (attendu 3.0–14.0 Md)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "bartowski/distil-labs_Qwen3.8-27B-flexible-chat-template-GGUF",
+      "tag": null,
+      "taille_go": 17.38,
+      "parametres_milliards": 27.0,
+      "licence": "apache-2.0",
+      "langues": [],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q4_K_M",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/bartowski/distil-labs_Qwen3.8-27B-flexible-chat-template-GGUF",
+      "description": ""
+    },
+    "huggingface:benANONYMOUS/Qwen-Image-2.1-7B:": {
+      "statut": "ecarte",
+      "raison": "licence inconnue (règle par défaut : refuser) ; pas de français annoncé (langues: en, zh, ja)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "benANONYMOUS/Qwen-Image-2.1-7B",
+      "tag": null,
+      "taille_go": 5.21,
+      "parametres_milliards": 7.0,
+      "licence": null,
+      "langues": [
+        "en",
+        "zh",
+        "ja"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q3_K_XL",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-7B",
+      "description": ""
+    },
     "huggingface:biplob123/gemma-4-e2b-grounded-health-GGUF:": {
       "statut": "ecarte",
       "raison": "hors tranche : 2.0 Md (attendu 3.0–14.0 Md)",
@@ -1261,6 +1562,28 @@
       "quantification": "Q4_K_M",
       "commande_pull": null,
       "source_url": "https://huggingface.co/ccore/CCORE-Web-Coder-4B",
+      "description": ""
+    },
+    "huggingface:cjitendr/openvoice-cleanup:": {
+      "statut": "ecarte",
+      "raison": "nombre de paramètres non déterminé ; pas de français annoncé (langues: en)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "cjitendr/openvoice-cleanup",
+      "tag": null,
+      "taille_go": 0.64,
+      "parametres_milliards": null,
+      "licence": "apache-2.0",
+      "langues": [
+        "en"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q8_0",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/cjitendr/openvoice-cleanup",
       "description": ""
     },
     "huggingface:dariolucas93/Qwen3-1.7B-Q4_K_M-GGUF:": {
@@ -1548,6 +1871,28 @@
       "source_url": "https://huggingface.co/lensetek/lensetek-edge-loop-3b-GGUF",
       "description": ""
     },
+    "huggingface:luvette/Inkling-2-Mini-Ora-2.4bpw-abliterated:": {
+      "statut": "ecarte",
+      "raison": "nombre de paramètres non déterminé ; pas de français annoncé (langues: en)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "luvette/Inkling-2-Mini-Ora-2.4bpw-abliterated",
+      "tag": null,
+      "taille_go": 7.76,
+      "parametres_milliards": null,
+      "licence": "apache-2.0",
+      "langues": [
+        "en"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": null,
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/luvette/Inkling-2-Mini-Ora-2.4bpw-abliterated",
+      "description": ""
+    },
     "huggingface:manhhoangvipbao/lor-model:": {
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
@@ -1655,6 +2000,28 @@
       "source_url": "https://huggingface.co/mradermacher/AH-Mechanic-1-4B-i1-GGUF",
       "description": ""
     },
+    "huggingface:mradermacher/Athene-V2-Chat-abliterated-GGUF:": {
+      "statut": "ecarte",
+      "raison": "trop gros : 47.42 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé ; licence inconnue (règle par défaut : refuser) ; pas de français annoncé (langues: en)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "mradermacher/Athene-V2-Chat-abliterated-GGUF",
+      "tag": null,
+      "taille_go": 47.42,
+      "parametres_milliards": null,
+      "licence": null,
+      "langues": [
+        "en"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q4_K_M",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/mradermacher/Athene-V2-Chat-abliterated-GGUF",
+      "description": ""
+    },
     "huggingface:mradermacher/BLIP-Live-GGUF:": {
       "statut": "ecarte",
       "raison": "trop gros : 21.71 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé ; licence 'cc-by-nc-4.0' non acceptée pour un usage pro (Non commerciale : interdite pour un usage professionnel.) ; pas de français annoncé (langues: en)",
@@ -1719,6 +2086,28 @@
       "quantification": "Q4_K_M",
       "commande_pull": null,
       "source_url": "https://huggingface.co/mradermacher/BLIP-Live-i1-GGUF",
+      "description": ""
+    },
+    "huggingface:mradermacher/BSL-1.7B-GGUF:": {
+      "statut": "ecarte",
+      "raison": "hors tranche : 1.7 Md (attendu 3.0–14.0 Md) ; pas de français annoncé (langues: en)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "mradermacher/BSL-1.7B-GGUF",
+      "tag": null,
+      "taille_go": 1.06,
+      "parametres_milliards": 1.7,
+      "licence": "apache-2.0",
+      "langues": [
+        "en"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q4_K_M",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/mradermacher/BSL-1.7B-GGUF",
       "description": ""
     },
     "huggingface:mradermacher/Behemoth_1.1_1.2_2.2_Magnum_V4-i1-GGUF:": {
@@ -2085,6 +2474,28 @@
       "source_url": "https://huggingface.co/mradermacher/Smaug-Humanizer-i1-GGUF",
       "description": ""
     },
+    "huggingface:mradermacher/TinyJ.O.S.I.E.-1.1B-32k-Base-GGUF:": {
+      "statut": "ecarte",
+      "raison": "hors tranche : 1.1 Md (attendu 3.0–14.0 Md) ; licence inconnue (règle par défaut : refuser) ; pas de français annoncé (langues: en)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "mradermacher/TinyJ.O.S.I.E.-1.1B-32k-Base-GGUF",
+      "tag": null,
+      "taille_go": 0.67,
+      "parametres_milliards": 1.1,
+      "licence": null,
+      "langues": [
+        "en"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q4_K_M",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/mradermacher/TinyJ.O.S.I.E.-1.1B-32k-Base-GGUF",
+      "description": ""
+    },
     "huggingface:mradermacher/WeMM-Ecom-4B-GGUF:": {
       "statut": "ecarte",
       "raison": "licence inconnue (règle par défaut : refuser)",
@@ -2318,6 +2729,29 @@
       "source_url": "https://huggingface.co/mrsirg97-rgb/osmos1.7b",
       "description": ""
     },
+    "huggingface:mustafaabdelnasser011/faheem:": {
+      "statut": "ecarte",
+      "raison": "nombre de paramètres non déterminé ; pas de français annoncé (langues: ar, en)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "mustafaabdelnasser011/faheem",
+      "tag": null,
+      "taille_go": 2.5,
+      "parametres_milliards": null,
+      "licence": "apache-2.0",
+      "langues": [
+        "ar",
+        "en"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q4_K_M",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/mustafaabdelnasser011/faheem",
+      "description": ""
+    },
     "huggingface:nandangowda/supermart-slm:": {
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé ; licence 'other' non acceptée pour un usage pro (Licence non reconnue : refusée par prudence.) ; pas de français annoncé (langues: en)",
@@ -2466,6 +2900,26 @@
       "quantification": "Q4_K_M",
       "commande_pull": null,
       "source_url": "https://huggingface.co/opirs/OPIRS-Child-0.9-Workstation-GGUF",
+      "description": ""
+    },
+    "huggingface:orzattyholdings/Sylor3Horizon:": {
+      "statut": "ecarte",
+      "raison": "trop gros : 47.17 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé ; licence inconnue (règle par défaut : refuser)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "orzattyholdings/Sylor3Horizon",
+      "tag": null,
+      "taille_go": 47.17,
+      "parametres_milliards": null,
+      "licence": null,
+      "langues": [],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q8_K_XL",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/orzattyholdings/Sylor3Horizon",
       "description": ""
     },
     "huggingface:pathcosmos/JANSORI:": {
@@ -2686,6 +3140,26 @@
       "source_url": "https://huggingface.co/salgr/SalgrAI_v2.1",
       "description": ""
     },
+    "huggingface:samsungzone/AS3:": {
+      "statut": "ecarte",
+      "raison": "trop gros : 50.51 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé ; licence inconnue (règle par défaut : refuser)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "samsungzone/AS3",
+      "tag": null,
+      "taille_go": 50.51,
+      "parametres_milliards": null,
+      "licence": null,
+      "langues": [],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": null,
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/samsungzone/AS3",
+      "description": ""
+    },
     "huggingface:satoshiNakomoroReal/murmur-cleanup:": {
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé ; licence 'other' non acceptée pour un usage pro (Licence non reconnue : refusée par prudence.)",
@@ -2704,6 +3178,26 @@
       "quantification": "Q2",
       "commande_pull": null,
       "source_url": "https://huggingface.co/satoshiNakomoroReal/murmur-cleanup",
+      "description": ""
+    },
+    "huggingface:schneewolflabs/Inkling2-26B-compact-thinking-GGUF:": {
+      "statut": "ecarte",
+      "raison": "hors tranche : 26.0 Md (attendu 3.0–14.0 Md)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "schneewolflabs/Inkling2-26B-compact-thinking-GGUF",
+      "tag": null,
+      "taille_go": 2.54,
+      "parametres_milliards": 26.0,
+      "licence": "apache-2.0",
+      "langues": [],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": null,
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/schneewolflabs/Inkling2-26B-compact-thinking-GGUF",
       "description": ""
     },
     "huggingface:sebekblessing/wan22-gpu:": {
@@ -2770,6 +3264,79 @@
       "source_url": "https://huggingface.co/selorahomes/Selora-AI-LLM-14B-ollama",
       "description": ""
     },
+    "huggingface:shreenidhics13/gnani-evon-v3.3-30B-A3B-GGUF:": {
+      "statut": "ecarte",
+      "raison": "trop gros : 33.69 Go >= 9.0 Go (budget mémoire) ; hors tranche : 30.0 Md (attendu 3.0–14.0 Md) ; licence 'other' non acceptée pour un usage pro (Licence non reconnue : refusée par prudence.) ; pas de français annoncé (langues: en, hi, bn, te, ta, mr, gu, kn, ml, pa, or)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "shreenidhics13/gnani-evon-v3.3-30B-A3B-GGUF",
+      "tag": null,
+      "taille_go": 33.69,
+      "parametres_milliards": 30.0,
+      "licence": "other",
+      "langues": [
+        "en",
+        "hi",
+        "bn",
+        "te",
+        "ta",
+        "mr",
+        "gu",
+        "kn",
+        "ml",
+        "pa",
+        "or"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q6_K",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/shreenidhics13/gnani-evon-v3.3-30B-A3B-GGUF",
+      "description": ""
+    },
+    "huggingface:staccs/Inkling-2-Mini-QWork-IQ4:": {
+      "statut": "ecarte",
+      "raison": "trop gros : 17.63 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "staccs/Inkling-2-Mini-QWork-IQ4",
+      "tag": null,
+      "taille_go": 17.63,
+      "parametres_milliards": null,
+      "licence": "apache-2.0",
+      "langues": [],
+      "formats": [
+        "gguf",
+        "mlx"
+      ],
+      "quantification": "IQ4_NL",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/staccs/Inkling-2-Mini-QWork-IQ4",
+      "description": ""
+    },
+    "huggingface:staccs/Inkling-2-Mini-QWork-Q8:": {
+      "statut": "ecarte",
+      "raison": "trop gros : 27.82 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "staccs/Inkling-2-Mini-QWork-Q8",
+      "tag": null,
+      "taille_go": 27.82,
+      "parametres_milliards": null,
+      "licence": "apache-2.0",
+      "langues": [],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q8_0",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/staccs/Inkling-2-Mini-QWork-Q8",
+      "description": ""
+    },
     "huggingface:stde/scoder:": {
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
@@ -2788,6 +3355,72 @@
       "quantification": "Q4_K_M",
       "commande_pull": null,
       "source_url": "https://huggingface.co/stde/scoder",
+      "description": ""
+    },
+    "huggingface:tablinum/Moon-Beam-2-8B-A1B-GGUF-Research-Preview:": {
+      "statut": "ecarte",
+      "raison": "pas de français annoncé (langues: en)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "tablinum/Moon-Beam-2-8B-A1B-GGUF-Research-Preview",
+      "tag": null,
+      "taille_go": 4.96,
+      "parametres_milliards": 8.0,
+      "licence": "mit",
+      "langues": [
+        "en"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q4_K_M",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B-GGUF-Research-Preview",
+      "description": ""
+    },
+    "huggingface:tablinum/Moon-Beam-2-8B-A1B-NPU-Research-Preview:": {
+      "statut": "ecarte",
+      "raison": "pas de français annoncé (langues: en)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "tablinum/Moon-Beam-2-8B-A1B-NPU-Research-Preview",
+      "tag": null,
+      "taille_go": 4.48,
+      "parametres_milliards": 8.0,
+      "licence": "mit",
+      "langues": [
+        "en"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q4_0",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B-NPU-Research-Preview",
+      "description": ""
+    },
+    "huggingface:tablinum/Moon-Beam-2-8B-A1B-NVFP4-Research-Preview:": {
+      "statut": "ecarte",
+      "raison": "pas de français annoncé (langues: en)",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "tablinum/Moon-Beam-2-8B-A1B-NVFP4-Research-Preview",
+      "tag": null,
+      "taille_go": 5.48,
+      "parametres_milliards": 8.0,
+      "licence": "mit",
+      "langues": [
+        "en"
+      ],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": null,
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B-NVFP4-Research-Preview",
       "description": ""
     },
     "huggingface:tencent/WeMM-Ecom-2B-GGUF:": {
@@ -2962,6 +3595,26 @@
       "source_url": "https://huggingface.co/walissoncasonatto/gemma-4-e4b-netops",
       "description": ""
     },
+    "huggingface:whitebadlabs/GLM-5.3-Flash-HeteroFlash-GGUF:": {
+      "statut": "ecarte",
+      "raison": "nombre de paramètres non déterminé",
+      "premiere_observation": "2026-12-01",
+      "vu_le": "2026-12-01",
+      "source": "huggingface",
+      "nom": "whitebadlabs/GLM-5.3-Flash-HeteroFlash-GGUF",
+      "tag": null,
+      "taille_go": 1.03,
+      "parametres_milliards": null,
+      "licence": "mit",
+      "langues": [],
+      "formats": [
+        "gguf"
+      ],
+      "quantification": "Q4K",
+      "commande_pull": null,
+      "source_url": "https://huggingface.co/whitebadlabs/GLM-5.3-Flash-HeteroFlash-GGUF",
+      "description": ""
+    },
     "huggingface:zeeebraa5/neuro-sama-12B_v0.3.5:": {
       "statut": "vu",
       "premiere_observation": "2026-11-23",
@@ -2985,7 +3638,7 @@
       "statut": "ecarte",
       "raison": "trop gros : 26.0 Go >= 9.0 Go (budget mémoire) ; hors tranche : 35.0 Md (attendu 3.0–14.0 Md)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "autotrust-jev",
       "tag": "35b",
@@ -3005,7 +3658,7 @@
       "statut": "ecarte",
       "raison": "trop gros : 11.0 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "autotrust-jev",
       "tag": "latest",
@@ -3025,7 +3678,7 @@
       "statut": "ecarte",
       "raison": "taille du fichier quantifié non déterminée ; nombre de paramètres non déterminé ; licence inconnue (règle par défaut : refuser)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "beam",
       "tag": null,
@@ -3045,7 +3698,7 @@
       "statut": "ecarte",
       "raison": "hors tranche : 27.0 Md (attendu 3.0–14.0 Md)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "bonsai-2",
       "tag": "27b",
@@ -3065,7 +3718,7 @@
       "statut": "ecarte",
       "raison": "hors tranche : 2.0 Md (attendu 3.0–14.0 Md)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "bonsai-2",
       "tag": "2b",
@@ -3084,7 +3737,7 @@
     "ollama:bonsai-2:4b": {
       "statut": "vu",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "bonsai-2",
       "tag": "4b",
@@ -3104,7 +3757,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "bonsai-2",
       "tag": "latest",
@@ -3124,7 +3777,7 @@
       "statut": "ecarte",
       "raison": "hors tranche : 2.0 Md (attendu 3.0–14.0 Md)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "d1-omni",
       "tag": "2b",
@@ -3144,7 +3797,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "d1-omni",
       "tag": "latest",
@@ -3164,7 +3817,7 @@
       "statut": "ecarte",
       "raison": "hors tranche : 2.0 Md (attendu 3.0–14.0 Md)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "d1",
       "tag": "2b",
@@ -3184,7 +3837,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "d1",
       "tag": "latest",
@@ -3204,7 +3857,7 @@
       "statut": "ecarte",
       "raison": "trop gros : 29.0 Go >= 9.0 Go (budget mémoire) ; hors tranche : 27.0 Md (attendu 3.0–14.0 Md)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "d3",
       "tag": "27b",
@@ -3224,7 +3877,7 @@
       "statut": "ecarte",
       "raison": "hors tranche : 2.0 Md (attendu 3.0–14.0 Md)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "d3",
       "tag": "2b",
@@ -3244,7 +3897,7 @@
       "statut": "ecarte",
       "raison": "trop gros : 10.0 Go >= 9.0 Go (budget mémoire)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "d3",
       "tag": "9b",
@@ -3264,7 +3917,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "d3",
       "tag": "latest",
@@ -3284,7 +3937,7 @@
       "statut": "ecarte",
       "raison": "trop gros : 23.0 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "flint",
       "tag": "latest",
@@ -3314,7 +3967,7 @@
       "statut": "ecarte",
       "raison": "taille du fichier quantifié non déterminée ; nombre de paramètres non déterminé ; licence inconnue (règle par défaut : refuser)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "hy4",
       "tag": null,
@@ -3334,7 +3987,7 @@
       "statut": "ecarte",
       "raison": "trop gros : 20.0 Go >= 9.0 Go (budget mémoire) ; hors tranche : 26.0 Md (attendu 3.0–14.0 Md)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "inkling-2-mini",
       "tag": "26b-a5b",
@@ -3354,7 +4007,7 @@
       "statut": "ecarte",
       "raison": "trop gros : 18.0 Go >= 9.0 Go (budget mémoire) ; hors tranche : 26.0 Md (attendu 3.0–14.0 Md)",
       "premiere_observation": "2026-11-24",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "inkling-2-mini",
       "tag": "26b-a5b-iq4_NL",
@@ -3374,7 +4027,7 @@
       "statut": "ecarte",
       "raison": "trop gros : 20.0 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "inkling-2-mini",
       "tag": "latest",
@@ -3394,7 +4047,7 @@
       "statut": "ecarte",
       "raison": "taille du fichier quantifié non déterminée ; nombre de paramètres non déterminé ; licence inconnue (règle par défaut : refuser)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "inkling-2-small",
       "tag": null,
@@ -3414,7 +4067,7 @@
       "statut": "ecarte",
       "raison": "hors tranche : 0.8 Md (attendu 3.0–14.0 Md)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "kev",
       "tag": "0.8b-bf16",
@@ -3434,7 +4087,7 @@
       "statut": "ecarte",
       "raison": "hors tranche : 0.8 Md (attendu 3.0–14.0 Md)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "kev",
       "tag": "0.8b-q8_0",
@@ -3453,7 +4106,7 @@
     "ollama:kev:4b-bf16": {
       "statut": "vu",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "kev",
       "tag": "4b-bf16",
@@ -3472,7 +4125,7 @@
     "ollama:kev:4b-q4_K_M": {
       "statut": "vu",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "kev",
       "tag": "4b-q4_K_M",
@@ -3491,7 +4144,7 @@
     "ollama:kev:4b-q8_0": {
       "statut": "vu",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "kev",
       "tag": "4b-q8_0",
@@ -3511,7 +4164,7 @@
       "statut": "ecarte",
       "raison": "trop gros : 18.0 Go >= 9.0 Go (budget mémoire)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "kev",
       "tag": "9b-bf16",
@@ -3530,7 +4183,7 @@
     "ollama:kev:9b-q4_K_M": {
       "statut": "vu",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "kev",
       "tag": "9b-q4_K_M",
@@ -3550,7 +4203,7 @@
       "statut": "ecarte",
       "raison": "trop gros : 9.5 Go >= 9.0 Go (budget mémoire)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "kev",
       "tag": "9b-q8_0",
@@ -3570,7 +4223,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "kev",
       "tag": "latest",
@@ -3590,7 +4243,7 @@
       "statut": "ecarte",
       "raison": "taille du fichier quantifié non déterminée ; nombre de paramètres non déterminé ; licence inconnue (règle par défaut : refuser)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "kimi-k3.1-pro",
       "tag": null,
@@ -3610,7 +4263,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "lfm3-audio",
       "tag": "latest",
@@ -3630,7 +4283,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "lfm3-omni",
       "tag": "latest",
@@ -3650,7 +4303,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "lfm3-vl",
       "tag": "latest",
@@ -3670,7 +4323,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "lfm3",
       "tag": "latest",
@@ -3690,7 +4343,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "mimo-v2.6",
       "tag": "latest",
@@ -3710,7 +4363,7 @@
       "statut": "ecarte",
       "raison": "taille du fichier quantifié non déterminée ; nombre de paramètres non déterminé ; licence inconnue (règle par défaut : refuser)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "minimax-m3.1-flash",
       "tag": null,
@@ -3740,7 +4393,7 @@
       "statut": "ecarte",
       "raison": "taille du fichier quantifié non déterminée ; nombre de paramètres non déterminé ; licence inconnue (règle par défaut : refuser)",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "muse-spark-open",
       "tag": null,
@@ -3759,7 +4412,7 @@
     "ollama:nemotron-3.5-bolt:e4b": {
       "statut": "vu",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "nemotron-3.5-bolt",
       "tag": "e4b",
@@ -3779,7 +4432,7 @@
       "statut": "ecarte",
       "raison": "trop gros : 25.0 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "nemotron-3.5-bolt",
       "tag": "latest",
@@ -3799,7 +4452,7 @@
       "statut": "ecarte",
       "raison": "trop gros : 9.3 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "nimble-v3",
       "tag": "latest",
@@ -3839,7 +4492,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "phonon",
       "tag": "31m-en",
@@ -3859,7 +4512,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "phonon",
       "tag": "40m-de",
@@ -3879,7 +4532,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "phonon",
       "tag": "40m-en",
@@ -3899,7 +4552,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "phonon",
       "tag": "40m-es",
@@ -3919,7 +4572,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "phonon",
       "tag": "40m-fr",
@@ -3939,7 +4592,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "phonon",
       "tag": "40m-multilingual",
@@ -3959,7 +4612,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "phonon",
       "tag": "40m-pt",
@@ -3979,7 +4632,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "phonon",
       "tag": "de",
@@ -3999,7 +4652,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "phonon",
       "tag": "en",
@@ -4019,7 +4672,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "phonon",
       "tag": "es",
@@ -4039,7 +4692,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "phonon",
       "tag": "fr",
@@ -4059,7 +4712,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "phonon",
       "tag": "latest",
@@ -4079,7 +4732,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "phonon",
       "tag": "multilingual",
@@ -4099,7 +4752,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "phonon",
       "tag": "pt",
@@ -4119,7 +4772,7 @@
       "statut": "ecarte",
       "raison": "nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "pplx-decider-flash",
       "tag": "latest",
@@ -4139,7 +4792,7 @@
       "statut": "ecarte",
       "raison": "trop gros : 17.0 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "pplx-decider",
       "tag": "latest",
@@ -4179,7 +4832,7 @@
       "statut": "ecarte",
       "raison": "trop gros : 39.0 Go >= 9.0 Go (budget mémoire) ; nombre de paramètres non déterminé",
       "premiere_observation": "2026-11-23",
-      "vu_le": "2026-11-24",
+      "vu_le": "2026-12-01",
       "source": "ollama",
       "nom": "ripple-preview",
       "tag": "latest",
